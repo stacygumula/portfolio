@@ -12,7 +12,21 @@
 		<meta name="description" content="Recent technical communication projects by Stacy Gumula: a 2025 UX redesign of the TTU Online Accessibility website and a draft university AI policy document." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-
+<style>
+			/* Skip link: hidden until it receives keyboard focus */
+			.skip-link {
+				position: absolute;
+				left: -9999px;
+				top: 0;
+				z-index: 10000;
+				background: #fff;
+				color: #000;
+				padding: 0.75em 1em;
+			}
+			.skip-link:focus { left: 0; }
+			.project-meta { margin-bottom: 1em; }
+		</style>
+		
 		<!-- Structured data: machine-readable summary of this page and its projects -->
 		<script type="application/ld+json">
 		{
