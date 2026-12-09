@@ -4,25 +4,43 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Stacy Gumula</title>
+		<title>Home - Stacy Gumula</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<!-- Removed user-scalable=no so visitors can pinch-zoom (WCAG 1.4.4) -->
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+			/* Skip link: hidden until it receives keyboard focus */
+			.skip-link {
+				position: absolute;
+				left: -9999px;
+				top: 0;
+				z-index: 10000;
+				background: #fff;
+				color: #000;
+				padding: 0.75em 1em;
+			}
+			.skip-link:focus { left: 0; }
+		</style>
 	</head>
 	<body class="index is-preload">
+		<a class="skip-link" href="#main">Skip to main content</a>
+
 		<div id="page-wrapper">
 
 			<!-- Header -->
 				<header id="header" class="alt">
 					<h1 id="logo"><a href="index.html">Stacy Gumula <span>Portfolio</span></a></h1>
-					<nav id="nav">
+					<nav id="nav" aria-label="Main">
 						<ul>
-							<li class="current"><a href="index.html">Home</a></li>
-							<li class="current"><a href="experience.html">Experience</a></li>
-							<li class="current"><a href="projects.html">Recent Projects</a></li>
+							<!-- Only the page you are on is marked current -->
+							<li class="current"><a href="index.html" aria-current="page">Home</a></li>
+							<li><a href="experience.html">Experience</a></li>
+							<li><a href="projects.html">Recent Projects</a></li>
 							<li><a href="mailto:stacy.gumula@yahoo.com" class="button primary">Contact Me</a></li>
 						</ul>
 					</nav>
@@ -55,15 +73,16 @@
 
 				</section>
 
-			<!-- Main -->
-				<article id="main">
+			<!-- Main: changed <article> to <main> so the page has a main landmark.
+			     If the layout shifts, check main.css for selectors that target "article". -->
+				<main id="main">
 <!-- Two -->
 						<section class="wrapper style1 container special">
 							<div class="row">
 								<div class="col-4 col-12-narrower">
 
 									<section>
-										<span class="icon solid featured fa-check"></span>
+										<span class="icon solid featured fa-check" aria-hidden="true"></span>
 										<header>
 											<h3>One Source of Truth</h3>
 										</header>
@@ -74,7 +93,7 @@
 								<div class="col-4 col-12-narrower">
 
 									<section>
-										<span class="icon solid featured fa-check"></span>
+										<span class="icon solid featured fa-check" aria-hidden="true"></span>
 										<header>
 											<h3>Fluent in Both</h3>
 										</header>
@@ -85,7 +104,7 @@
 								<div class="col-4 col-12-narrower">
 
 									<section>
-										<span class="icon solid featured fa-check"></span>
+										<span class="icon solid featured fa-check" aria-hidden="true"></span>
 										<header>
 											<h3>Metrics Minded</h3>
 										</header>
@@ -114,7 +133,9 @@
 								</div>
 								<div class="col-4 col-12-narrower imp-narrower">
 
-									<ul class="featured-icons">
+									<!-- Purely decorative icons with placeholder labels ("Feature 1" etc.),
+									     so they are hidden from screen readers -->
+									<ul class="featured-icons" aria-hidden="true">
 										<li><span class="icon fa-clock"><span class="label">Feature 1</span></span></li>
 										<li><span class="icon solid fa-laptop"><span class="label">Feature 2</span></span></li>
 										<li><span class="icon solid fa-inbox"><span class="label">Feature 3</span></span></li>
@@ -136,7 +157,7 @@
 								<div class="col-6 col-12-narrower">
 
 									<section>
-										<a href="projects.html" class="image featured"><img src="images/accessibility-website.png" alt="" /></a>
+										<a href="projects.html" class="image featured"><img src="images/accessibility-website.png" alt="Screenshot of the Prototype of the redesigned TTU Online Accessibility website homepage"/></a>
 										<header>
 											<h3>Redesigning the Accessibility Website</h3>
 										</header>
@@ -147,7 +168,7 @@
 								<div class="col-6 col-12-narrower">
 
 									<section>
-										<a href="projects.html" class="image featured"><img src="images/AI-policy.png" alt="" /></a>
+										<a href="projects.html" class="image featured"><img src="images/AI-policy.png" alt="Banner graphic for the AI policy project" /></a>
 										<header>
 											<h3>Drafting AI Policy for an Organization</h3>
 										</header>
@@ -167,7 +188,7 @@
 						</section>
 
 						<header class="special container">
-						<span class="icon solid fa-chart-bar"></span>
+						<span class="icon solid fa-chart-bar" aria-hidden="true"></span>
 					<h2>Away From the Desk</h2>
 						<p>My life has taken me to some unexpected places, all thanks to my husband's time in the U.S. Navy. 
 							<br />
@@ -176,9 +197,8 @@
 						my teaching career in high school math and got the chance to travel more, visiting Hawaii and Japan along the way. 
 						<br />
 						While I've loved every place we've called home, I've chosen to settle back in Lubbock, Texas, now that I have a four-year-old son. 
-						These days, my biggest adventures involve hunting down the latest Monster Jam truck to add to his growing collection.</p> </br>
-						</br>
-						<img src="images/states.png" alt="Outlines of California, Guam and Texas">
+						These days, my biggest adventures involve hunting down the latest Monster Jam truck to add to his growing collection.</p> <br /><br />
+						<img src="images/states.png" alt="Outlines of California, Guam and Texas" />
 					</header>
 
 						<!-- Three -->
@@ -198,7 +218,7 @@
 							</div>
 						</section>
 
-				</article>
+				</main>
 
 			<!-- CTA -->
 				<section id="cta">
@@ -209,23 +229,20 @@
 					<footer>
 						<ul class="buttons">
 							<li><a href="mailto:stacy.gumula@yahoo.com" class="button primary">Get in Touch</a></li>
-							<li><a href="#" class="button">Back to Top</a></li>
+							<li><a href="#page-wrapper" class="button">Back to Top</a></li>
 						</ul>
 					</footer>
 
 				</section>
 
-			<!-- Footer -->
+			<!-- Footer (matches projects.html and experience.html) -->
 				<footer id="footer">
 
-					<ul class="icons">
-						<li><a href="#" class="icon brands circle fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="#" class="icon brands circle fa-facebook-f"><span class="label">Facebook</span></a></li>
-						<li><a href="#" class="icon brands circle fa-github"><span class="label">Github</span></a></li>
-					</ul>
+					<!-- Removed the Twitter, Facebook, and Github links because they pointed to "#".
+					     Add them back only with real profile URLs. -->
 
 					<ul class="copyright">
-						<li>&copy; StacyGumula</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						<li>&copy; Stacy Gumula. Written and designed by Stacy Gumula; last updated <time datetime="2026-12">December 2026</time>.</li><li>Template: <a href="https://html5up.net">HTML5 UP</a></li>
 					</ul>
 
 				</footer>
