@@ -4,55 +4,102 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Projects - Stacy Gumula</title>
+		<title>Recent Projects - Stacy Gumula Portfolio</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Recent technical communication projects by Stacy Gumula: a 2025 UX redesign of the TTU Online Accessibility website and a draft university AI policy document." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<!-- Structured data: machine-readable summary of this page and its projects -->
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "CollectionPage",
+			"name": "Recent Projects - Stacy Gumula Portfolio",
+			"url": "https://stacygumula.github.io/portfolio/projects.html",
+			"author": {
+				"@type": "Person",
+				"name": "Stacy Gumula",
+				"url": "https://stacygumula.github.io/portfolio/index.html"
+			},
+			"dateModified": "2026-12",
+			"mainEntity": {
+				"@type": "ItemList",
+				"itemListElement": [
+					{
+						"@type": "ListItem",
+						"position": 1,
+						"item": {
+							"@type": "CreativeWork",
+							"name": "UX Design: Redesigning an Accessibility Website",
+							"description": "A 2025 UX redesign of the TTU Online Accessibility website, covering research, design iterations, prototypes, and usability testing. Many changes are live on the site.",
+							"dateCreated": "2025",
+							"url": "https://www.stacygumula.com/portfolio-collections/ux-design/webdesign",
+							"author": { "@type": "Person", "name": "Stacy Gumula" }
+						}
+					},
+					{
+						"@type": "ListItem",
+						"position": 2,
+						"item": {
+							"@type": "CreativeWork",
+							"name": "Drafting Documentation: AI Policy",
+							"description": "A hypothetical, comprehensive university AI policy document drafted to align with ethical guidelines and regulatory requirements.",
+							"author": { "@type": "Person", "name": "Stacy Gumula" }
+						}
+					}
+				]
+			}
+		}
+		</script>
 	</head>
 	<body class="no-sidebar is-preload">
+		<a class="skip-link" href="#main">Skip to main content</a>
+
 		<div id="page-wrapper">
 
 			<!-- Header -->
 				<header id="header">
 					<h1 id="logo"><a href="index.html">Stacy Gumula <span>Portfolio</span></a></h1>
-					<nav id="nav">
+					<nav id="nav" aria-label="Main">
 						<ul>
-							<li class="current"><a href="index.html">Home</a></li>
-							<li class="current"><a href="experience.html">Experience</a></li>
-							<li class="current"><a href="projects.html">Recent Projects</a></li>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="experience.html">Experience</a></li>
+							<li class="current"><a href="projects.html" aria-current="page">Recent Projects</a></li>
 							<li><a href="mailto:stacy.gumula@yahoo.com" class="button primary">Contact Me</a></li>
 						</ul>
 					</nav>
 				</header>
 
-			<!-- Main -->
-				<article id="main">
+			<!-- Main: changed <article> to <main> so the page has a main landmark.
+			     If the layout shifts, check main.css for selectors that target "article". -->
+				<main id="main">
 
 					<header class="special container">
-						<span class="icon solid fa-laptop"></span> 
+						<span class="icon solid fa-laptop" aria-hidden="true"></span>
 						<h2>Recent <strong>Projects</strong></h2>
-						<p>Take a look at some of my recent work.</p>
+						<p>Two recent projects by Stacy Gumula: a UX redesign of a university accessibility website and a draft university AI policy.</p>
 					</header>
+
 					<!-- One -->
 						<section class="wrapper style4 container">
 
 							<!-- Content -->
 								<div class="content">
-									<section>
-										<a href="#" class="image featured"><img src="images/accessibility-page.png" alt="screenshot of the accessibility website prototype"/></a>
+									<section aria-labelledby="project-ux">
+										<span class="image featured"><img src="images/accessibility-page.png" alt="Screenshot of the Prototype of the redesigned TTU Online Accessibility website homepage" /></span>
 										<header>
-											<h3>UX Design: Redesigning an Accessibility Website</h3>
+											<h3 id="project-ux">UX Design: Redesigning an Accessibility Website</h3>
 										</header>
-										<p>This portfolio showcases the UX design process that was done in 2025 for the TTU Online Accessibility website, detailing the steps taken to improve usability and accessibility. It includes research, design iterations, prototypes, and usability testing results to highlight the evolution of the site and the solutions implemented.
-											As federal accessibility regulations continue to evolve and online education continues to increase, the TTU Online Accessibility website will continue to support a growing number of faculty and staff. With nearly a decade since its last update, the current design contained an overwhelming amount of information, making it difficult to locate key resources. This highlighted the need for a refreshed design that improved usability and ensured long-term compliance.
-										Many of the changes were implemented and can still be found on the <a href="https://www.depts.ttu.edu/online/accessibility/">TTU Online Accessibility website </a>.
-										</p>
+										<p class="project-meta"><strong>Role:</strong> UX designer. <strong>Year:</strong> 2025. <strong>Methods:</strong> research, design iterations, prototyping, usability testing.</p>
+										<p><strong>Summary:</strong> In 2025, I redesigned the TTU Online Accessibility website, a resource for Texas Tech faculty and staff that had gone nearly a decade without an update. My research, prototypes, and usability testing aimed to make key resources easier to find, and many of the changes are now live on the site.</p>
+										<p><strong>Background:</strong> This case study documents the full design process, from research through usability testing, and shows how the site evolved. As federal accessibility regulations change and online education grows, the site will serve a growing number of faculty and staff. The previous design held an overwhelming amount of information that made key resources hard to locate, which showed the need for a redesign that improved usability and supported long-term compliance. You can see many of the changes on the <a href="https://www.depts.ttu.edu/online/accessibility/">live TTU Online Accessibility website</a>.</p>
 									<footer>
 											<ul class="buttons">
-												<li><a href="https://www.stacygumula.com/portfolio-collections/ux-design/webdesign" class="button large">Accessibility Website Details</a></li>
+												<li><a href="https://www.stacygumula.com/portfolio-collections/ux-design/webdesign" class="button large">Read the full accessibility website redesign case study</a></li>
 											</ul>
 										</footer>
 									</section>
@@ -64,17 +111,16 @@
 
 							<!-- Content -->
 								<div class="content">
-									<section>
-										<a href="#" class="image featured"><img src="images/AI-policy.png" alt="banner depicting ai policy"/></a>
+									<section aria-labelledby="project-ai">
+										<span class="image featured"><img src="images/AI-policy.png" alt="Banner graphic for the AI policy project" /></span>
 										<header>
-											<h3>Drafting Documentation: AI Policy</h3>
+											<h3 id="project-ai">Drafting Documentation: AI Policy</h3>
 										</header>
-										<p>This project involved drafting a hypothetical comprehensive documentation for the university's AI policy to ensure alignment with ethical guidelines and regulatory requirements.
-											
-										</p>
+										<p class="project-meta"><strong>Role:</strong> Author. <strong>Type:</strong> Hypothetical policy document.</p>
+										<p><strong>Summary:</strong> I drafted a hypothetical, comprehensive university AI policy document written to align with ethical guidelines and regulatory requirements.</p>
 									<footer>
 											<ul class="buttons">
-												<li><a href="https://texastechuniversity-my.sharepoint.com/:b:/g/personal/stacy_gumula_ttu_edu/IQB3empCIy--TJcm0agl0EWAAR-oigb6yc-4X4SnNRrUWRQ?e=nXN00H" class="button small">AI Policy Details</a></li>
+												<li><a href="https://texastechuniversity-my.sharepoint.com/:b:/g/personal/stacy_gumula_ttu_edu/IQB3empCIy--TJcm0agl0EWAAR-oigb6yc-4X4SnNRrUWRQ?e=nXN00H" class="button small">View the AI policy draft (PDF)</a></li>
 											</ul>
 										</footer>
 									</section>
@@ -82,19 +128,13 @@
 
 						</section>
 
-				</article>
+				</main>
 
 			<!-- Footer -->
 				<footer id="footer">
 
-					<ul class="icons">
-						<li><a href="#" class="icon brands circle fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="#" class="icon brands circle fa-facebook-f"><span class="label">Facebook</span></a></li>
-						<li><a href="#" class="icon brands circle fa-github"><span class="label">Github</span></a></li>
-					</ul>
-
 					<ul class="copyright">
-						<li>&copy; Stacy Gumula</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						<li>&copy; Stacy Gumula. Written and designed by Stacy Gumula; last updated <time datetime="2026-12">December 2026</time>.</li><li>Template: <a href="https://html5up.net">HTML5 UP</a></li>
 					</ul>
 
 				</footer>
